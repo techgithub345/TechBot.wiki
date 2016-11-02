@@ -1,0 +1,1 @@
+Having a bug with the TechBot Discord bot? Send a message to my repository!
